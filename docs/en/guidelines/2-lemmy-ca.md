@@ -106,6 +106,8 @@ Content from a foreign instance is judged by the same standards and guidelines. 
 
 - View a live list of federated and blocked instances: [lemmy.ca/instances](https://lemmy.ca/instances)
 
+- Some federated communities are hidden from default feeds: [Hidden Communities](2-lemmy-ca-hidden-communities.md)
+
 - View announcements about federation decisions: [!main@lemmy.ca](https://lemmy.ca/c/main)
 
 ## Appeals
