@@ -207,7 +207,15 @@ export const en = defineConfig({
             {
               text: 'lemmy.ca',
               link: '/en/guidelines/2-lemmy-ca',
+              collapsed: true,
+              items: [
+                {
+                  text: 'Hidden Communities',
+                  link: '/en/guidelines/2-lemmy-ca-hidden-communities',
+                },
+              ],
             },
+
             {
               text: 'piefed.ca',
               link: '/en/guidelines/2-piefed-ca',
