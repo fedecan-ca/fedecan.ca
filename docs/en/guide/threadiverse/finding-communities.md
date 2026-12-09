@@ -27,7 +27,7 @@ Subscribing to one of these will help you find out about more communities over t
 
 - **[!newcommunities@lemmy.world](https://lemmy.ca/c/newcommunities@lemmy.world)**: See posts about new communities as they are created or rebooted.
 - **[!communitypromo@lemmy.ca](https://lemmy.ca/c/CommunityPromo@lemmy.ca)**: Users will promote their communities and ask for recommendations.
-- **[!trendingcommunities@feddit.nl](https://lemmy.ca/c/trendingcommunities@feddit.nl)**: This is an automated community that posts regular updates on which communities grew the most in the past week.
+- **[!fedilytics@piefed.zip](https://piefed.zip/c/fedilytics)**: Regular stats and analysis on activity and growth across the Fediverse.
 
 **Other Helpful Communities**
 

@@ -90,8 +90,10 @@ There are various third party tools that can create posts for you.
 
 [LemmySchedule](https://github.com/RikudouSage/LemmySchedule) is a third party tool that can schedule posts ahead of time. It supports recurring posts, incremental numbering in post titles, scheduled pin/unpin, and more. You can use it to schedule out discussion threads ahead of time.
 
-**Automation:**
+<!-- **Automation:**
 
+Commented out pending resolution of the rss.ponder.cat/ibbit.at outage (2026-12).
+The current tool is supposed to be https://ibbit.at.
 [RSS Ponder.cat](https://rss.ponder.cat/post/34622) is a third party tool that lets you request content from a particular RSS feed for your community. You need to be a moderator of the community in order to subscribe to feeds within that community.
 
 The commands are as follows:
@@ -102,3 +104,4 @@ The commands are as follows:
 /list {community}@{instance} # List all feeds for a community
 /help # Show a help message
 ```
+-->
