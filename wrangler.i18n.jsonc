@@ -1,6 +1,7 @@
 {
   "name": "fedecan-i18n",
   "compatibility_date": "2026-12-10",
+  "workers_dev": false,
   "assets": {
     "directory": "./lunaria/dist",
     "not_found_handling": "none",
