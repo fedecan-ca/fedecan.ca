@@ -5,7 +5,8 @@
     "@types/node": "^24.13.3",
     "feed": "^5.2.1",
     "prettier": "3.8.3",
-    "vitepress": "^1.6.4"
+    "vitepress": "^1.6.4",
+    "wrangler": "^4.136.2"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
@@ -13,13 +14,15 @@
     "docs:preview": "vitepress preview docs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "lunaria:build": "lunaria build --config lunaria/lunaria.config.json",
-    "lunaria:preview": "lunaria preview --config lunaria/lunaria.config.json",
-    "lunaria:fedecan": "lunaria build --config lunaria/lunaria.config.json && lunaria preview --config lunaria/lunaria.config.json"
+    "lunaria:build": "lunaria build --config lunaria/lunaria.config.ts",
+    "lunaria:preview": "lunaria preview --config lunaria/lunaria.config.ts",
+    "lunaria:fedecan": "lunaria build --config lunaria/lunaria.config.ts && lunaria preview --config lunaria/lunaria.config.ts",
+    "deploy": "pnpm docs:build && wrangler deploy",
+    "deploy:i18n": "pnpm lunaria:build && wrangler deploy -c wrangler.i18n.jsonc"
   },
   "dependencies": {
     "@cynber/vitepress-valence": "^0.2.2",
-    "@lunariajs/core": "^0.1.1",
+    "@lunariajs/core": "^0.3.0",
     "chart.js": "^4.5.1",
     "chartjs-chart-geo": "^4.3.6",
     "chartjs-plugin-datalabels": "^2.2.0"
