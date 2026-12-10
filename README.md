@@ -1,12 +1,14 @@
 # Fedecan.ca
 
-This is the repository for the [fedecan.ca](https://fedecan.ca) website. The site is built with VitePress and deployed to GitHub Pages.
+This is the repository for the [fedecan.ca](https://fedecan.ca) website.
 
 ## Development
 
 ### **Setup & Start a local development server:**
 
-[recommended extension](https://marketplace.visualstudio.com/items?itemName=Vue.volar) for VS Code
+If you use VS Code, or a compatible editor, the recommended extension for working on VitePress is [Vue Volar](https://open-vsx.org/extension/Vue/volar).
+
+To get started:
 
 ```bash
 pnpm install    # install dependencies
@@ -41,10 +43,19 @@ If you don't see any errors, you can make a PR to the main branch.
 **Other Tips:**
 
 - When linking to other pages, [don't use any file extensions](https://vitepress.dev/guide/routing#linking-between-pages).
-- If you are getting a warning message on the `.github/workflows/deploy.yml` file, refresh it by following the [instructions here](https://github.com/github/vscode-github-actions/issues/215#issuecomment-1634719484).
 
 ## Translate Content
 
-We are using [Lunaria](https://lunaria.dev/) to manage translations. We will add more information here when we are ready for people to contribute translations.
+We use [Lunaria](https://lunaria.dev/) to track translation status. The dashboard at [translations.fedecan.ca](https://translations.fedecan.ca/) shows every English page and whether its French version is complete, outdated, or missing.
 
-See the translation progress at [lang.fedecan.ca](https://lang.fedecan.ca/).
+### How to contribute a translation
+
+1. **Check the dashboard** for pages marked **Missing (❌)** or **Outdated (🔄)**.
+
+2. **Find the English source.** All source content lives in `docs/en/`. For example, the source for the dashboard entry `en/guide/get-started.md` is `docs/en/guide/get-started.md`.
+
+3. **Create the French file at the mirrored path.** Create the matching directory and file under `docs/fr/`. You must use the same filename and path. If you are translating a new page, we recommend copying the English file to the new location and translating it in place.
+
+4. **Translate the content in the markdown only.** Use your best judgement when making changes. You can update links to the `/fr/` equivalent paths, as well as modifying headers and parts of the frontmatter.
+
+5. **Open a pull request** against `main`. A maintainer will review it, and the dashboard will pick up the new translation automatically once it is merged.
